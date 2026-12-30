@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | DiceVerse</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+<a class="logo" href="index.html">⚄ DiceVerse</a>
+<button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="links"><a href="index.html" aria-current=page>Home</a><a href="game.html">Play Game</a><a href="stats.html">Statistics</a><a href="leaderboard.html">Leaderboard</a><button id="theme">Light theme</button></nav>
+</header>
+<main>
+<section class="hero"><div><h1>ROLL THE DICE. TEST YOUR LUCK.</h1>
+<p>Step into a neon arena. Throw one die or two, chase sixes, and climb your own leaderboard.</p>
+<a class="btn" href="game.html">START PLAYING</a> <a class="btn ghost" href="#features">EXPLORE GAME</a></div>
+<div class="stage float"><div data-die></div></div></section>
+<section id="features"><h2>Features</h2><div class="grid"><article class="card"><h3>3D dice</h3><p>Real CSS cubes that tumble and land on your result.</p></article><article class="card"><h3>Live statistics</h3><p>Averages, extremes and a face distribution chart.</p></article><article class="card"><h3>Leaderboard</h3><p>Save your best score under your name.</p></article></div></section>
+<section><h2>How to play</h2><div class="grid"><article class="card"><h3>1. Pick a mode</h3><p>Choose Single Dice or Double Dice.</p></article><article class="card"><h3>2. Roll</h3><p>Press Roll Dice and wait for the dice to land.</p></article><article class="card"><h3>3. Track</h3><p>Check your statistics and save your best score.</p></article></div></section>
+<section><h2>Game modes</h2><div class="grid">
+<a class="card" href="game.html?mode=1"><h3>⚀ Single Dice</h3><p>Score 1 to 6. A six triggers confetti.</p></a>
+<a class="card" href="game.html?mode=2"><h3>⚁ ⚂ Double Dice</h3><p>Score 2 to 12. A twelve triggers confetti.</p></a></div></section></main>
+<footer>DiceVerse · Developed by JEEVAN · Register Number 25BCS028</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

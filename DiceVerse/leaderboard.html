@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaderboard & About | DiceVerse</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+<a class="logo" href="index.html">⚄ DiceVerse</a>
+<button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="links"><a href="index.html">Home</a><a href="game.html">Play Game</a><a href="stats.html">Statistics</a><a href="leaderboard.html" aria-current=page>Leaderboard</a><button id="theme">Light theme</button></nav>
+</header>
+<main>
+<h1>Leaderboard</h1>
+<section class="card"><p id="best"></p>
+<form id="save"><label for="name">Player name</label> <input id="name" maxlength="20" required> <button class="btn">Save score</button></form>
+<p id="msg" aria-live="polite"></p>
+<div class="scroll"><table><thead><tr><th>Rank</th><th>Player</th><th>Highest score</th><th>Date</th></tr></thead><tbody id="board"></tbody></table></div>
+<button class="btn ghost" id="wipe">Clear leaderboard</button></section>
+<h2>About DiceVerse</h2>
+<p>DiceVerse is a browser dice game. Each die is a random whole number from 1 to 6, produced by Math.floor(Math.random() * 6) + 1. The result appears after the dice finish tumbling.</p><div class="grid"><article class="card"><h3>Game rules</h3><p>Single mode scores one die. Double mode adds two independent dice. Your best score is your highest roll so far. A six (single) or twelve (double) is a special roll.</p></article><article class="card"><h3>Technologies</h3><p>HTML5, CSS3, vanilla JavaScript, localStorage and the Web Audio API.</p></article><article class="card"><h3>Developer: JEEVAN</h3><p>Register Number: 25BCS028<br>Project: Dice Roller Game<br>Technologies: HTML, CSS, JavaScript</p></article></div></main>
+<footer>DiceVerse · Developed by JEEVAN · Register Number 25BCS028</footer>
+<script src="js/main.js"></script><script src="js/leaderboard.js"></script>
+</body>
+</html>

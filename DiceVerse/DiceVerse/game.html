@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Game | DiceVerse</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+<a class="logo" href="index.html">⚄ DiceVerse</a>
+<button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="links"><a href="index.html">Home</a><a href="game.html" aria-current=page>Play Game</a><a href="stats.html">Statistics</a><a href="leaderboard.html">Leaderboard</a><button id="theme">Light theme</button></nav>
+</header>
+<main>
+<h1>Gaming arena</h1>
+<div class="bar"><button class="btn ghost mode" data-mode="1">Single Dice</button><button class="btn ghost mode" data-mode="2">Double Dice</button><button class="btn ghost" id="sound"></button></div>
+<p id="help"></p>
+<section class="card arena"><div class="stage"><div id="d1" data-die></div><div id="d2" data-die></div></div>
+<p id="result" aria-live="polite">Press Roll Dice to start.</p>
+<button class="btn" id="roll">Roll Dice</button> <button class="btn ghost" id="reset">Reset game</button></section>
+<div class="grid"><div class="card">Total rolls<b id="count">0</b></div><div class="card">Highest roll<b id="high">–</b></div></div>
+<section class="card"><h3>Recent results</h3><ul id="recent" class="chips"></ul></section></main>
+<footer>DiceVerse · Developed by JEEVAN · Register Number 25BCS028</footer>
+<script src="js/main.js"></script><script src="js/game.js"></script>
+</body>
+</html>

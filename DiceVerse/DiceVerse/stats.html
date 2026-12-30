@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics | DiceVerse</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+<a class="logo" href="index.html">⚄ DiceVerse</a>
+<button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="links"><a href="index.html">Home</a><a href="game.html">Play Game</a><a href="stats.html" aria-current=page>Statistics</a><a href="leaderboard.html">Leaderboard</a><button id="theme">Light theme</button></nav>
+</header>
+<main>
+<h1>Statistics</h1><p>Highest, lowest, average and distribution count every individual die.</p>
+<div class="grid" id="tiles"></div>
+<section class="card"><h3>Results distribution</h3><div id="chart"></div></section>
+<section class="card"><h3>Recent roll history</h3><ul id="history"></ul></section>
+<button class="btn" id="clear">Reset Statistics</button></main>
+<footer>DiceVerse · Developed by JEEVAN · Register Number 25BCS028</footer>
+<script src="js/main.js"></script><script src="js/stats.js"></script>
+</body>
+</html>
